@@ -1,0 +1,445 @@
+/* Страница отдельной карточки. */
+
+.card-page {
+    font-family: 'Onest', sans-serif;
+}
+
+.current-card {
+    color: #FAFAFA;
+}
+
+.character-page-start {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.character-page-title {
+    flex: 1;
+    min-width: 0;
+}
+
+.character-page-title h1 {
+    font-family: 'Montserrat', sans-serif;
+    color: #FAFAFA;
+    font-size: 36px;
+    margin: 0;
+}
+
+.character-subtitle {
+    color: #A1A1AA;
+    font-size: 14px;
+    margin: 8px 0 0;
+}
+
+.character-description {
+    color: #A1A1AA;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 12px 0 0;
+    max-width: 720px;
+}
+
+.character-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.character-save,
+.character-copy-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 44px;
+    padding: 0 16px;
+    background-color: #09090B;
+    color: #FAFAFA;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-family: 'Onest', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.character-copy-link {
+    border-color: #27272A;
+}
+
+.character-save:hover,
+.character-copy-link:hover {
+    background-color: #1F1F23;
+}
+
+/* Изображение и информация о персонаже. */
+
+.character-card {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.character-image {
+    flex: 1 1 320px;
+    max-width: 400px;
+    min-width: 0;
+    padding: 5px;
+    background-color: #1F1F23;
+    border: 1px solid #27272A;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.character-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+}
+
+.character-info {
+    flex: 1 1 420px;
+    min-width: 0;
+}
+
+.character-series-and-element {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.character-series,
+.character-element {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #FAFAFA;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.character-series {
+    border: 1px solid #27272A;
+}
+
+.character-element {
+    background-color: #27272A;
+}
+
+.character-info h2 {
+    color: #FAFAFA;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 26px;
+    margin: 10px 0 4px;
+}
+
+.character-id {
+    color: #A1A1AA;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.character-quote {
+    background-color: #1F1F23;
+    border: 1px solid #27272A;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+}
+
+.character-quote h3,
+.character-talent h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #FAFAFA;
+    font-size: 14px;
+    margin: 0 0 8px;
+}
+
+.character-quote h3 svg {
+    color: #FB923C;
+}
+
+.character-quote p,
+.character-talent p {
+    color: #A1A1AA;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Характеристики. */
+
+.character-stats {
+    border-top: 1px solid #27272A;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.character-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 16px;
+    padding: 12px 0;
+}
+
+.character-stat {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.character-stat span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #A1A1AA;
+}
+
+.character-total {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #27272A;
+    padding-top: 10px;
+    color: #FAFAFA;
+}
+
+/* Талант персонажа. */
+
+.character-talent {
+    border: 1px solid #27272A;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.character-talent-rarity {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.character-talent-rarity select {
+    width: 230px;
+    max-width: 100%;
+    height: 44px;
+    background-color: #09090B;
+    color: #FAFAFA;
+    border: 1px solid #27272A;
+    border-radius: 8px;
+    font-family: 'Onest', sans-serif;
+    font-size: 14px;
+    padding: 0 36px 0 12px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    color-scheme: dark;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A1A1AA' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
+}
+
+.character-talent-rarity select:focus {
+    outline: none;
+    border-color: #FB923C;
+    box-shadow: 0 0 0 3px rgba(251, 146, 60, 0.3);
+}
+
+.character-talent-rarity select,
+.character-talent-rarity select::picker(select) {
+    appearance: base-select;
+    scrollbar-color: #A1A1AA #121214;
+}
+
+.character-talent-rarity select::picker(select) {
+    background-color: #121214;
+    border: 1px solid #27272A;
+    border-radius: 8px;
+    margin-top: 8px;
+    padding: 4px;
+    max-height: 320px;
+    overflow-y: auto;
+}
+
+.character-talent-rarity select::picker-icon {
+    display: none;
+}
+
+.character-talent-rarity option {
+    color: #FAFAFA;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.character-talent-rarity option:hover {
+    background-color: #27272A;
+}
+
+.character-talent-rarity option:checked {
+    background-color: #1F1F23;
+    outline: 1px solid #FB923C;
+    font-weight: 600;
+}
+
+.character-talent-rarity option::checkmark {
+    order: 1;
+    margin-left: auto;
+}
+
+/* Дополнительные ссылки. */
+
+.character-resources {
+    margin-top: 40px;
+    border-top: 1px solid #27272A;
+    padding-top: 24px;
+}
+
+.character-resources h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    margin: 0 0 24px;
+}
+
+.character-resource-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+.character-resource-links a {
+    color: #FAFAFA;
+    font-family: 'Onest', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+.character-resource-links svg {
+    display: none;
+}
+
+/* Адаптивность страницы персонажа. */
+
+@media (max-width: 860px) {
+    .character-card {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+
+    .character-image {
+        flex: none;
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .character-info {
+        flex: none;
+        width: 100%;
+    }
+
+    .character-page-title {
+        overflow-wrap: anywhere;
+    }
+
+    .character-info {
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 600px) {
+    .character-page-start {
+        flex-direction: column;
+        gap: 16px;
+        margin-bottom: 24px;
+    }
+
+    .character-page-title h1 {
+        font-size: 26px;
+    }
+
+    .character-description {
+        font-size: 14px;
+    }
+
+    .character-actions {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .character-save,
+    .character-copy-link {
+        flex: 1;
+        justify-content: center;
+    }
+
+    .character-image {
+        max-width: 340px;
+    }
+
+    .character-info h2 {
+        font-size: 22px;
+    }
+
+    .character-quote {
+        padding: 12px;
+    }
+
+    .character-stats-grid {
+        gap: 12px 16px;
+    }
+
+    .character-stat {
+        gap: 8px;
+    }
+
+    .character-talent {
+        padding: 12px;
+    }
+
+    .character-talent-rarity select {
+        width: 100%;
+    }
+
+    .character-resources {
+        margin-top: 24px;
+        padding-top: 20px;
+    }
+
+    .character-resources h2 {
+        font-size: 18px;
+        margin-bottom: 16px;
+    }
+
+    .character-resource-links {
+        gap: 20px;
+    }
+
+    .character-resource-links a {
+        font-size: 14px;
+    }
+
+    .current-card {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 359px) {
+    .character-stats-grid {
+        grid-template-columns: 1fr;
+    }
+}

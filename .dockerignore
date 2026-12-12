@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+**/.idea/
+**/.vs/
+**/.git/
+**/TestResults/
+**/*.user
+**/*.suo
+
+AniGame.UnitTests/

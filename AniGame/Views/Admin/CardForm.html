@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>${Title} - AniGame</title>
+    <link rel="icon" href="/images/favicon.ico">
+    <link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+
+<main class="card-form-container">
+
+    <h1>${Title}</h1>
+
+    $if(HasError)
+    <p class="error">${Error}</p>
+    $endif
+
+    <form action="${Action}" method="post">
+
+        <input type="hidden" name="id" value="${Card.Id}">
+
+        <label for="originalId">Original ID</label>
+        <input type="number" id="originalId" name="originalId"
+               value="${Card.OriginalId}" min="1"
+               max="2147483647" required>
+
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name"
+               value="${Card.Name}" maxlength="200" required>
+
+        <label for="seriesId">Series</label>
+        <select id="seriesId" name="seriesId" required>
+            <option value="">Select series</option>
+
+            $foreach(var item in SeriesOptions)
+            <option value="${item.Id}" $if(item.Selected) selected $endif>
+                ${item.Name}
+            </option>
+            $endfor
+        </select>
+
+        <label for="elementId">Element</label>
+        <select id="elementId" name="elementId" required>
+            <option value="">Select element</option>
+
+            $foreach(var item in ElementOptions)
+            <option value="${item.Id}" $if(item.Selected) selected $endif>
+                ${item.Name}
+            </option>
+            $endfor
+        </select>
+
+        <label for="talentId">Talent</label>
+        <select id="talentId" name="talentId" required>
+            <option value="">Select talent</option>
+
+            $foreach(var item in TalentOptions)
+            <option value="${item.Id}" $if(item.Selected) selected $endif>
+                ${item.Name}
+            </option>
+            $endfor
+        </select>
+
+        <label for="imageUrl">Image path</label>
+        <input type="text" id="imageUrl" name="imageUrl"
+               value="${Card.ImageUrl}"
+               placeholder="/images/cards/1394.png"
+               pattern="/images/cards/[a-zA-Z0-9_\-]+\.(png|jpg|jpeg|webp|avif)"
+               required>
+
+        <div class="stats-grid">
+
+            <div>
+                <label for="hp">HP</label>
+                <input type="number" id="hp" name="hp"
+                       value="${Card.Hp}" min="1"
+                       max="2147483647" required>
+            </div>
+
+            <div>
+                <label for="atk">ATK</label>
+                <input type="number" id="atk" name="atk"
+                       value="${Card.Atk}" min="1"
+                       max="2147483647" required>
+            </div>
+
+            <div>
+                <label for="def">DEF</label>
+                <input type="number" id="def" name="def"
+                       value="${Card.Def}" min="1"
+                       max="2147483647" required>
+            </div>
+
+            <div>
+                <label for="spd">SPD</label>
+                <input type="number" id="spd" name="spd"
+                       value="${Card.Spd}" min="1"
+                       max="2147483647" required>
+            </div>
+
+        </div>
+
+        <label for="talentDescription">Talent description</label>
+        <textarea id="talentDescription" name="talentDescription"
+                  rows="5" required>${Card.TalentDescription}</textarea>
+
+        <label for="quote">Quote</label>
+        <textarea id="quote" name="quote"
+                  rows="3">${Card.Quote}</textarea>
+
+        <label for="artist">Artist</label>
+        <input type="text" id="artist" name="artist"
+               value="${Card.Artist}" maxlength="200">
+
+        <label class="checkbox-label">
+            <input type="checkbox" name="isLatestPatch"
+                   value="true" $if(Card.IsLatestPatch) checked $endif>
+            Latest patch
+        </label>
+
+        <div class="form-actions">
+            <button type="submit">Save card</button>
+            <a href="/admin/index">Cancel</a>
+        </div>
+
+    </form>
+
+</main>
+
+</body>
+</html>

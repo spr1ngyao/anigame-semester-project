@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - AniGame</title>
+    <link rel="icon" href="/images/favicon.ico">
+    <link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+
+<main class="login-container">
+    <h1>Admin Login</h1>
+
+    $if(HasError)
+    <p class="error">${Error}</p>
+    $endif
+
+    <form action="/auth/login" method="post">
+        <label for="login">Login</label>
+        <input
+                type="text"
+                id="login"
+                name="login"
+                pattern="[a-zA-Z0-9_]{3,30}"
+                minlength="3"
+                maxlength="30"
+                autocomplete="username">
+
+        <label for="password">Password</label>
+        <input
+                type="password"
+                id="password"
+                name="password"
+                maxlength="128"
+                autocomplete="current-password">
+
+        <button type="submit">Sign in</button>
+    </form>
+
+    <a href="/cards">Back to catalog</a>
+</main>
+
+</body>
+</html>

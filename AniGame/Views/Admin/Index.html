@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - AniGame</title>
+    <link rel="icon" href="/images/favicon.ico">
+    <link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+
+<main class="admin-container">
+
+    <header class="admin-header">
+        <h1>AniGame Admin Panel</h1>
+
+        <div class="admin-actions">
+            <a href="/cards">Back to catalog</a>
+
+            <form action="/auth/logout" method="post">
+                <button type="submit">Logout</button>
+            </form>
+        </div>
+    </header>
+
+    <div class="cards-heading">
+        <h2>Cards (${Count})</h2>
+
+        <a class="add-card-link" href="/admin/create">
+            + Add card
+        </a>
+    </div>
+
+    <div class="table-container">
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Original ID</th>
+                <th>Image</th>
+                <th>Name</th>
+                <th>HP</th>
+                <th>ATK</th>
+                <th>DEF</th>
+                <th>SPD</th>
+                <th>Actions</th>
+            </tr>
+            </thead>
+
+            <tbody>
+            $foreach(var card in Cards)
+            <tr>
+                <td>${card.Id}</td>
+                <td>${card.OriginalId}</td>
+                <td>
+                    <img class="card-image"
+                         src="${card.ImageUrl}"
+                         alt="${card.Name}">
+                </td>
+                <td>${card.Name}</td>
+                <td>${card.Hp}</td>
+                <td>${card.Atk}</td>
+                <td>${card.Def}</td>
+                <td>${card.Spd}</td>
+                <td class="row-actions">
+                    <a href="/card?id=${card.Id}">View</a>
+                    <a href="/admin/edit?id=${card.Id}">Edit</a>
+                    <a class="delete-link"
+                       href="/admin/confirmdelete?id=${card.Id}">Delete</a>
+                </td>
+            </tr>
+            $endfor
+            </tbody>
+        </table>
+    </div>
+
+</main>
+
+</body>
+</html>

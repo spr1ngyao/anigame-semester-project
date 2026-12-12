@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AniGame", "AniGame\AniGame.csproj", "{7D778DDF-E094-41BA-BE6C-88053E71BF92}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AniGame.UnitTests", "AniGame.UnitTests\AniGame.UnitTests.csproj", "{44AC2112-1B55-47D8-BD8D-E78E813139F6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AniGame.HtmlTemplating", "AniGame.HtmlTemplating\AniGame.HtmlTemplating.csproj", "{4DA4EF53-2920-4EFE-A65D-32F7F3E05CF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AniGame.ORM", "AniGame.ORM\AniGame.ORM.csproj", "{BA1E1A85-FFAB-4A29-B717-6F33BC39FD85}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7D778DDF-E094-41BA-BE6C-88053E71BF92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D778DDF-E094-41BA-BE6C-88053E71BF92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D778DDF-E094-41BA-BE6C-88053E71BF92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D778DDF-E094-41BA-BE6C-88053E71BF92}.Release|Any CPU.Build.0 = Release|Any CPU
+		{44AC2112-1B55-47D8-BD8D-E78E813139F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44AC2112-1B55-47D8-BD8D-E78E813139F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44AC2112-1B55-47D8-BD8D-E78E813139F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44AC2112-1B55-47D8-BD8D-E78E813139F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4DA4EF53-2920-4EFE-A65D-32F7F3E05CF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DA4EF53-2920-4EFE-A65D-32F7F3E05CF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DA4EF53-2920-4EFE-A65D-32F7F3E05CF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DA4EF53-2920-4EFE-A65D-32F7F3E05CF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA1E1A85-FFAB-4A29-B717-6F33BC39FD85}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA1E1A85-FFAB-4A29-B717-6F33BC39FD85}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA1E1A85-FFAB-4A29-B717-6F33BC39FD85}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA1E1A85-FFAB-4A29-B717-6F33BC39FD85}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

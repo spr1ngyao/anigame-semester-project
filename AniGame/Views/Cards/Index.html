@@ -1,0 +1,645 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Card Database: Stats & Talents</title>
+    <link rel="icon" href="/images/favicon.ico">
+    <link rel="stylesheet" href="/style.css">
+
+    <!-- Шрифт Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Afacad:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Wix+Madefor+Display:wght@400..800&display=swap" rel="stylesheet">
+
+    <!-- Шрифт Onest -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Afacad:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Onest:wght@100..900&family=Wix+Madefor+Display:wght@400..800&display=swap" rel="stylesheet">
+    <script src="/cards.js" defer></script>
+</head>
+
+<body>
+<header>
+    <div class="site-header">
+        <div class="website-logo">
+            <a href="/">
+                <div class="img-logo-dark">
+                    <img src="/images/logo_dark.avif" alt="Логотип AniGame">
+                </div>
+
+                <div class="name-website">
+                    ANIGAME
+                </div>
+            </a>
+        </div>
+
+        <div class="top-left-menu">
+            <div class="link-home-in-header">
+                <a href="/">
+                    <div class="svg-home">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house lucide-home mobile-tabbar-icon" aria-hidden="true">
+                            <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+                            <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                        </svg>
+                    </div>
+
+                    <div class="name-home">
+                        Home
+                    </div>
+                </a>
+            </div>
+
+            <div class="link-vote-in-header">
+                <a href="/">
+                    <div class="svg-vote">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-vote mobile-tabbar-icon" aria-hidden="true">
+                            <path d="m9 12 2 2 4-4"></path>
+                            <path d="M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5V7Z"></path>
+                            <path d="M22 19H2"></path>
+                        </svg>
+                    </div>
+
+                    <div class="name-vote">
+                        Vote
+                    </div>
+                </a>
+            </div>
+
+            <div class="link-support-us-in-header">
+                <a href="/">
+                    <div class="svg-support-us">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gem mobile-tabbar-icon" aria-hidden="true">
+                            <path d="M10.5 3 8 9l4 13 4-13-2.5-6"></path>
+                            <path d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z"></path>
+                            <path d="M2 9h20"></path>
+                        </svg>
+                    </div>
+
+                    <div class="name-support-us">
+                        Support Us
+                    </div>
+                </a>
+            </div>
+
+            <div class="link-database-in-header">
+                <a href="/">
+                    <div class="svg-database">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-database mobile-tabbar-icon" aria-hidden="true">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                            <path d="M3 5V19A9 3 0 0 0 21 19V5"></path>
+                            <path d="M3 12A9 3 0 0 0 21 12"></path>
+                        </svg>
+                    </div>
+
+                    <div class="name-database">
+                        Database
+                    </div>
+                </a>
+            </div>
+
+            <div class="link-learn-in-header">
+                <a href="/">
+                    <div class="svg-learn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap mobile-tabbar-icon" aria-hidden="true">
+                            <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path>
+                            <path d="M22 10v6"></path>
+                            <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path>
+                        </svg>
+                    </div>
+
+                    <div class="name-learn">
+                        Learn
+                    </div>
+                </a>
+            </div>
+
+            <div class="link-documentation-in-header">
+                <a href="/">
+                    <div class="svg-documentation">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text mobile-tabbar-icon" aria-hidden="true">
+                            <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path>
+                            <path d="M10 9H8"></path>
+                            <path d="M16 13H8"></path>
+                            <path d="M16 17H8"></path>
+                        </svg>
+                    </div>
+
+                    <div class="name-documentation">
+                        Documentation
+                    </div>
+                </a>
+            </div>
+
+            <div class="link-more-in-header">
+                <a href="/">
+                    <div class="svg-more">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu mobile-tabbar-icon" aria-hidden="true">
+                            <path d="M4 5h16"></path>
+                            <path d="M4 12h16"></path>
+                            <path d="M4 19h16"></path>
+                        </svg>
+                    </div>
+
+                    <div class="name-more">
+                        More
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="top-right-menu">
+            <a href="/">
+                <div class="settings">
+                    <div class="svg-settings">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings-2" aria-hidden="true">
+                            <path d="M14 17H5"></path>
+                            <path d="M19 7h-9"></path>
+                            <circle cx="17" cy="17" r="3"></circle>
+                            <circle cx="7" cy="7" r="3"></circle>
+                        </svg>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="site-main">
+        <div class="home-or-cards">
+            <div class="home-main-link">
+                <a href="/">Home</a>
+            </div>
+            /
+            <div class="cards-main-link">
+                <a href="/cards">Cards</a>
+            </div>
+        </div>
+
+        <div class="items-start">
+            <div style="width: 672px;">
+                <div class="page-title">
+                    <h1>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-database" aria-hidden="true">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                            <path d="M3 5V19A9 3 0 0 0 21 19V5"></path>
+                            <path d="M3 12A9 3 0 0 0 21 12"></path>
+                        </svg>
+
+                        Anime Card Database
+                    </h1>
+                </div>
+
+                <div class="page-description">
+                    <p>
+                        Browse every AniGame card by character, series, element and talent, with base stats and artwork.
+                    </p>
+                </div>
+            </div>
+
+            <div class="database-view">
+                <div class="link-cards-in-main">
+                    <a href="/cards">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers lucide-layers-3" aria-hidden="true">
+                            <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path>
+                            <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path>
+                            <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path>
+                        </svg>
+
+                        Cards
+                    </a>
+                </div>
+
+                <div class="link-skins-in-main">
+                    <a href="/">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shirt" aria-hidden="true">
+                            <path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"></path>
+                        </svg>
+
+                        Skins
+                    </a>
+                </div>
+
+                <div class="link-talents-in-main">
+                    <a href="/">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles lucide-stars" aria-hidden="true">
+                            <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path>
+                            <path d="M20 2v4"></path>
+                            <path d="M22 4h-4"></path>
+                            <circle cx="4" cy="20" r="2"></circle>
+                        </svg>
+
+                        Talents
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <form class="filters" action="/cards" method="get" autocomplete="off">
+            <div class="filter-search">
+                <label for="search">Search</label>
+
+                <div class="search-input-and-svg">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true">
+                        <path d="m21 21-4.34-4.34"></path>
+                        <circle cx="11" cy="11" r="8"></circle>
+                    </svg>
+
+                    <input
+                            id="search"
+                            type="search"
+                            name="search"
+                            placeholder="Search characters, series, IDs..."
+                            value="${Search}"
+                    >
+                </div>
+            </div>
+
+            <div class="filter-series">
+                <label for="series">Series</label>
+
+                <input
+                        id="series"
+                        type="text"
+                        name="series"
+                        list="series-list"
+                        placeholder="Any series"
+                        value="${SelectedSeries}"
+                >
+
+                <datalist id="series-list">
+                    $foreach(var item in SeriesOptions)
+                    <option value="${item.Name}"></option>
+                    $endfor
+                </datalist>
+            </div>
+
+            <div class="filter-element">
+                <label for="element">Element</label>
+
+                <select id="element" name="element" data-selected="${SelectedElement}">
+                    <option value="all-elements">Any element</option>
+
+                    $foreach(var item in ElementOptions)
+                    <option value="${item.Name}">${item.Symbol} ${item.Name}</option>
+                    $endfor
+                </select>
+            </div>
+
+            <div class="filter-sort">
+                <label for="sort">Sort</label>
+
+                <select id="sort" name="sort" data-selected="${Sort}">
+                    <option value="newest">Release: Newest</option>
+                    <option value="oldest">Release: Oldest</option>
+                    <option value="a-z">Name: A-Z</option>
+                    <option value="z-a">Name: Z-A</option>
+                    <option value="health-points">HP: High to Low</option>
+                    <option value="attack">ATK: High to Low</option>
+                    <option value="speed">SPD: High to Low</option>
+                    <option value="deffence">DEF: High to Low</option>
+                </select>
+            </div>
+
+            <div class="filter-talent-rarity">
+                <label for="talent-rarity">Talent rarity</label>
+
+                <select id="talent-rarity" name="talent-rarity" disabled title="Not available">
+                    <option value="default">Default</option>
+                    <option value="common">Common</option>
+                    <option value="uncommon">Uncommon</option>
+                    <option value="rare">Rare</option>
+                    <option value="super-rare">Super Rare</option>
+                    <option value="ultra-rare">Ultra Rare</option>
+                </select>
+            </div>
+
+            <div class="filter-quick-filters">
+                <label for="quick-filters">Quick filters</label>
+
+                <div class="latest-and-saved">
+                    <div class="checkbox-and-text-quick-filters">
+                        <label>
+                            <input
+                                    type="checkbox"
+                                    id="quick-filters"
+                                    name="latestOnly"
+                                    value="true"
+                                    $if(LatestOnly) checked $endif
+                            >
+
+                            <span>
+                Latest patch only
+              </span>
+                        </label>
+                    </div>
+
+                    <div class="checkbox-and-text-quick-filters-saved-on-this-device">
+                        <label>
+                            <input
+                                    type="checkbox"
+                                    id="saved-on-this-device"
+                                    name="saved-on-this-device"
+                                    value="on"
+                                    disabled
+                            >
+
+                            <span>
+                Saved on this device
+              </span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reset-and-copy-link">
+                <button type="submit" class="copy-link-filters">
+                    Apply
+                </button>
+
+                <button type="button" class="reset-filters">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw" aria-hidden="true">
+                        <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                        <path d="M3 3v5h5"></path>
+                    </svg>
+
+                    Reset
+                </button>
+
+                <button type="button" class="copy-link-filters">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-link" aria-hidden="true">
+                        <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                        <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                    </svg>
+
+                    Copy link
+                </button>
+            </div>
+        </form>
+
+        <div class="cards-count">
+            ${Count} cards
+        </div>
+
+        <div class="cards-container">
+            $foreach(var item in Cards)
+            <a href="/card?id=${item.Card.Id}" class="card">
+                <div class="card-image">
+                    <img src="${item.Card.ImageUrl}" alt="${item.Card.Name}">
+                </div>
+
+                <div class="card-info">
+                    <h2>${item.Card.Name}</h2>
+
+                    <p class="card-id">
+                        ID ${item.Card.OriginalId}
+                    </p>
+
+                    <div class="card-series-and-element">
+              <span class="card-series">
+                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12 2 10 5-10 5L2 7z"></path>
+                  <path d="m2 12 10 5 10-5"></path>
+                  <path d="m2 17 10 5 10-5"></path>
+                </svg>
+
+                ${item.Series.Name}
+              </span>
+
+                        <span class="card-element">
+                ${item.Element.Symbol} ${item.Element.Name}
+              </span>
+                    </div>
+
+                    <div class="card-talent">
+                        <h3>🏆 Talent</h3>
+
+                        <p>
+                            <strong>
+                                ${item.Talent.Name} [${item.TalentType}]:
+                            </strong>
+
+                            ${item.TalentText}
+                        </p>
+                    </div>
+
+                    <div class="card-stats">
+                        <div class="card-stats-grid">
+                            <div class="card-stat">
+                                <span>♡ HP</span>
+                                <strong>${item.Card.Hp}</strong>
+                            </div>
+
+                            <div class="card-stat">
+                                <span>⚔ ATK</span>
+                                <strong>${item.Card.Atk}</strong>
+                            </div>
+
+                            <div class="card-stat">
+                                <span>⛨ DEF</span>
+                                <strong>${item.Card.Def}</strong>
+                            </div>
+
+                            <div class="card-stat">
+                                <span>ϟ SPD</span>
+                                <strong>${item.Card.Spd}</strong>
+                            </div>
+                        </div>
+
+                        <div class="card-stats-total">
+                            <span>Total</span>
+                            <strong>${item.Card.Total}</strong>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            $endfor
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="site-footer">
+        <div>
+            <div class="website-logo">
+                <a href="/">
+                    <div class="img-logo-dark">
+                        <img src="/images/logo_dark.avif" alt="Логотип AniGame">
+                    </div>
+
+                    <div class="name-website">
+                        ANIGAME
+                    </div>
+                </a>
+            </div>
+
+            <div style="width: 100%; max-width: 335px;">
+                <p class="discord">Collect anime cards, climb floors, join raids and trade with other players, all inside Discord.</p>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <div class="play-footer">
+                <h2>Play</h2>
+
+                <ul>
+                    <li>
+                        <a href="/">Vote</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Candy Escape</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Inventory</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Collection</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Market</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Auctions</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Leaderboard</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Tools</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="resources-footer">
+                <h2>Resources</h2>
+
+                <ul>
+                    <li>
+                        <a href="/">Learn</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Documentation</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Commands</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Guides</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Database</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Updates</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Anime series collections</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="community-footer">
+                <h2>Community</h2>
+
+                <ul>
+                    <li>
+                        <a href="/">Events</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Reviews</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Support Us</a>
+                    </li>
+
+                    <li>
+                        <a href="/">About AniGame</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Creator resources</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="support-footer">
+                <h2>Support</h2>
+
+                <ul>
+                    <li>
+                        <a href="/">Help</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Helpdesk</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Status</a>
+                    </li>
+
+                    <li>
+                        <a href="/">Install App</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom-border">
+        <!-- Полоса. -->
+    </div>
+
+    <div class="footer-bottom">
+        <div class="footer-bottom-up">
+            <p>© 2026 AniGame</p>
+            <a href="/">
+                Play in Discord
+
+                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link size-3" aria-hidden="true">
+                    <path d="M15 3h6v6"></path>
+                    <path d="M10 14 21 3"></path>
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                </svg>
+            </a>
+
+            <a href="/">
+                Add to your server
+
+                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link size-3" aria-hidden="true">
+                    <path d="M15 3h6v6"></path>
+                    <path d="M10 14 21 3"></path>
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                </svg>
+            </a>
+        </div>
+
+        <div class="footer-bottom-down">
+            <a href="/">Terms</a>
+            <a href="/">Privacy Policy</a>
+            <a href="/">Refund Policy</a>
+            <a href="/">Copyright</a>
+            <a href="/">About ads</a>
+            <a href="/">Advertise with us</a>
+            <a href="/">Cookie & advertissing settings</a>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

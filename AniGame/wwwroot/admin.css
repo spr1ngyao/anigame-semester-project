@@ -1,0 +1,316 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px;
+    background: #09090b;
+    color: #fafafa;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color-scheme: dark;
+}
+
+.login-container {
+    max-width: 360px;
+    margin: 80px auto;
+    padding: 24px;
+    background: #141416;
+    border: 1px solid #27272a;
+    border-radius: 8px;
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 24px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 16px;
+    background: #09090b;
+    color: #fafafa;
+    border: 1px solid #3f3f46;
+    border-radius: 4px;
+    font: inherit;
+}
+
+input:focus {
+    outline: none;
+    border-color: #a1a1aa;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 4px;
+    background: #fafafa;
+    color: #09090b;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d4d4d8;
+}
+
+.login-container button {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+a {
+    color: #a1a1aa;
+}
+
+a:hover {
+    color: #fafafa;
+}
+
+.error {
+    color: #f87171;
+}
+
+.admin-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #27272a;
+}
+
+.admin-header h1 {
+    margin: 0;
+}
+
+.admin-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid #27272a;
+}
+
+th {
+    background: #141416;
+    color: #a1a1aa;
+}
+
+tbody tr:hover {
+    background: #141416;
+}
+
+.card-image {
+    width: 40px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+}
+
+.card-form-container {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 16px;
+    background: #09090b;
+    color: #fafafa;
+    border: 1px solid #3f3f46;
+    border-radius: 4px;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.checkbox-label input {
+    width: auto;
+    margin: 0;
+}
+
+.form-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.cards-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.add-card-link {
+    padding: 10px 16px;
+    background: #fafafa;
+    color: #09090b;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.add-card-link:hover {
+    background: #d4d4d8;
+    color: #09090b;
+}
+
+.row-actions {
+    white-space: nowrap;
+}
+
+.row-actions a {
+    margin-right: 10px;
+}
+
+.delete-link {
+    color: #f87171;
+}
+
+.delete-link:hover {
+    color: #fca5a5;
+}
+
+.delete-button {
+    background: #b91c1c;
+    color: #fafafa;
+}
+
+.delete-button:hover {
+    background: #991b1b;
+}
+
+/* Адаптивность административной панели. */
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    .admin-header {
+        gap: 16px;
+    }
+
+    .admin-actions {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .cards-heading {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .table-container {
+        max-width: 100%;
+    }
+
+    table {
+        min-width: 750px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 16px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .admin-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .admin-actions {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .login-container {
+        margin: 40px auto;
+        padding: 20px;
+    }
+
+    input,
+    select,
+    textarea {
+        font-size: 16px;
+    }
+
+    button,
+    .add-card-link {
+        min-height: 44px;
+    }
+
+    .form-actions {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .form-actions button {
+        flex: 1;
+    }
+
+    .card-form-container {
+        overflow-wrap: anywhere;
+    }
+
+    th, td {
+        padding: 8px 10px;
+    }
+}
